@@ -27,6 +27,9 @@ public class RoutesConfig {
                 .route("compras", r -> r.path("/api/compras/**")
                         .filters(f -> f.retry(2))
                         .uri(comprasUri))
+                .route("videojuegos", r -> r.path("/api/videojuegos/**")
+                        .filters(f -> f.retry(2))
+                        .uri(comprasUri))                  // el catalogo vive en ms-compras (misma BD)
                 .build();
     }
 }

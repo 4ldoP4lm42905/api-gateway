@@ -18,6 +18,7 @@ alcanzables dentro de la red overlay de Docker Swarm.
 | `/api/auth/**` (resto) | `lb://ms-usuarios` | JWT |
 | `/api/usuarios/**` | `lb://ms-usuarios` | JWT (DELETE: rol ADMIN) |
 | `/api/compras/**` | `lb://ms-compras` | JWT |
+| `/api/videojuegos/**` | `lb://ms-compras` | JWT (escritura: rol ADMIN, validado en ms-compras) |
 | `/actuator/health` | gateway | público |
 
 ## Cómo protege el backend
